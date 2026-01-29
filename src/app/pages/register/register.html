@@ -1,0 +1,15 @@
+<div class="row vh-100">
+    <div class="col-4"></div>
+    <div class="col-4 text-center m-2">
+        <h1 class="text-success">REGISTER</h1>
+        <input [(ngModel)]="user.username"  type="text" placeholder="Username" name="username" class="form-control m-2">
+        <input [(ngModel)]="user.email" type="text" placeholder="Email" name="email" class="form-control m-2">
+        <input [(ngModel)]="user.password" type="text" placeholder="Password" name="password" class="form-control m-2">
+        <input [(ngModel)]="user.cpassword" type="text" placeholder="Password" name="cpassword" class="form-control m-2">
+        <div>
+            <button type="button" class="btn btn-outline-success" (click)="register()">Register</button>
+
+        </div>
+    </div>
+    <div class="col-4"></div>
+</div>

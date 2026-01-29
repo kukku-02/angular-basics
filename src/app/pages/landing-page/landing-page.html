@@ -1,0 +1,39 @@
+
+<div class="row vh-100">
+    <div class="col-4"></div>
+    <div class="col-4 mt-3">
+        <div>
+    <h1 class="text-dark text-center" >Angular Introduction</h1>
+
+    <h3 class="text-dark text-center">{{dataBinding}}</h3>
+    <h4 class="text-dark text-center">{{version}}</h4>
+    <div class="text-center">
+        <img [src]="imgUrl" width="250px" alt="" >
+    </div>
+    <div class="text-center m-1">
+        <!-- event binding (html->ts) -->
+        @if(isStatus){
+            <button (click)="btnClick()" type="button" class="btn btn-outline-dark btn-lg">Get Start</button>
+        }@else {
+            <h1>Error</h1>
+        }
+       
+    </div>
+    <br>
+    <div class="text-center m-1">
+        <!-- event binding using $event  html->ts)-->
+        <input type="text" (change)="getDetails($event)" name="" id="" class="form-control border border-dark">
+
+        <!-- template reference variable (html->ts) -->
+         <input type="text" #inputData (change)="getName(inputData)" name="" id="" class="form-control border border-dark mt-1" >
+
+         @for (item of todos; track $index) {
+        <h4>{{item.todo}}</h4>
+        <h6>{{item.completed}}</h6>
+    }
+    </div>
+    
+</div>
+    </div>
+    <div class="col-4"></div>
+</div>
